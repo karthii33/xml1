@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+
+<users>
+
+    <user>
+        <id>1</id>
+        <name>Karthii</name>
+        <role>Student</role>
+        <department>cse</department>
+        <email>karthik@example.com</email>
+    </user>
+
+    <user>
+        <id>2</id>
+        <name>P.suresh Kumar</name>
+        <role>Faculty</role>
+        <department>cse</department>
+        <email>psuresh@example.com</email>
+    </user>
+
+    <user>
+        <id>3</id>
+        <name>Teju</name>
+        <role>Student</role>
+        <department>cse</department>
+        <email>teju@example.com</email>
+    </user>
+
+    <user>
+        <id>4</id>
+        <name>S.Nandini</name>
+        <role>Faculty</role>
+        <department>cse</department>
+        <email>snandini@example.com</email>
+    </user>
+
+    <user>
+        <id>5</id>
+        <name>Arjun</name>
+        <role>Student</role>
+        <department>cse</department>
+        <email>arjun@example.com</email>
+    </user>
+
+    <user>
+        <id>6</id>
+        <name>Karthii</name>
+        <role>Student</role>
+        <department>cse</department>
+        <email>karthik@example.com</email>
+    </user>
+
+    <user>
+        <id>7</id>
+        <name>P.suresh Kumar</name>
+        <role>Faculty</role>
+        <department>cse</department>
+        <email>psuresh@example.com</email>
+    </user>
+
+    <user>
+        <id>8</id>
+        <name>Teju</name>
+        <role>Student</role>
+        <department>cse</department>
+        <email>teju@example.com</email>
+    </user>
+
+    <user>
+        <id>9</id>
+        <name>S.Nandini</name>
+        <role>Faculty</role>
+        <department>cse</department>
+        <email>snandini@example.com</email>
+    </user>
+
+    <user>
+        <id>10</id>
+        <name>Arjun</name>
+        <role>Student</role>
+        <department>cse</department>
+        <email>arjun@example.com</email>
+    </user>
+
+</users>
